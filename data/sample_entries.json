@@ -1,0 +1,20 @@
+[
+  {
+    "title": "HackerRank is way too expensive",
+    "description": "Our team is looking for alternatives to HackerRank. The pricing is getting ridiculous and we are thinking about switching away to something more affordable.",
+    "link": "https://reddit.com/r/hiring/123",
+    "pubDate": "Sat, 25 Apr 2026 10:00:00 GMT"
+  },
+  {
+    "title": "HireVue bias issues",
+    "description": "I hate the HireVue automated interviews. The AI feels biased and the UX is buggy. It's a recruiter bottleneck and we've had many candidates complain about the slow interface.",
+    "link": "https://news.ycombinator.com/item?id=456",
+    "pubDate": "Sat, 25 Apr 2026 11:00:00 GMT"
+  },
+  {
+    "title": "Just a normal post",
+    "description": "I love coding in Python, it is a great language for building signal detectors.",
+    "link": "https://blog.dev/post/789",
+    "pubDate": "Sat, 25 Apr 2026 12:00:00 GMT"
+  }
+]

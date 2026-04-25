@@ -1,0 +1,29 @@
+service: competitor-signal-detector
+
+provider:
+  name: aws
+  runtime: python3.9
+  region: us-east-1
+  stage: dev
+
+functions:
+  # Task: Automated background ingestion
+  fetchSignals:
+    handler: handler.fetch_handler
+    events:
+      - schedule: rate(1 hour)
+
+  # Task: On-demand analysis via API
+  parseAndScore:
+    handler: handler.pipeline_handler
+    events:
+      - http:
+          path: detect
+          method: post
+
+plugins:
+  - serverless-python-requirements
+
+custom:
+  pythonRequirements:
+    dockerizePip: non-linux  # Ensures Windows compatibility for Linux deployment

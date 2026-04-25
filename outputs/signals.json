@@ -1,0 +1,66 @@
+[
+  {
+    "company": "hirevue",
+    "signal_type": "competitor_grievance",
+    "source_url": "https://news.ycombinator.com/item?id=456",
+    "matched_keywords": [
+      "recruiter bottleneck",
+      "bias",
+      "biased",
+      "buggy"
+    ],
+    "pain_points": [
+      "bias",
+      "recruiter_bottleneck",
+      "technical_issues"
+    ],
+    "signal_score": 92,
+    "detected_at": "2026-04-25T06:22:44.785492+00:00",
+    "reason": "Complaint about hirevue detected. Pain points: bias, recruiter_bottleneck, technical_issues. High-confidence signal."
+  },
+  {
+    "company": "hackerrank",
+    "signal_type": "competitor_grievance",
+    "source_url": "https://reddit.com/r/hiring/123",
+    "matched_keywords": [
+      "expensive",
+      "switching away",
+      "alternative"
+    ],
+    "pain_points": [
+      "churn_signal",
+      "cost"
+    ],
+    "signal_score": 89,
+    "detected_at": "2026-04-25T06:22:44.785456+00:00",
+    "reason": "Complaint about hackerrank detected. Pain points: churn_signal, cost. High-confidence signal."
+  },
+  {
+    "company": "hackerrank",
+    "signal_type": "competitor_grievance",
+    "source_url": "https://github.com/CoderScreen/coderscreen",
+    "matched_keywords": [
+      "alternative"
+    ],
+    "pain_points": [
+      "churn_signal"
+    ],
+    "signal_score": 63,
+    "detected_at": "2026-04-25T11:29:11.961317+00:00",
+    "reason": "Complaint about hackerrank detected. Pain points: churn_signal. Medium-confidence signal."
+  },
+  {
+    "company": "hackerrank",
+    "signal_type": "competitor_grievance",
+    "source_url": "https://segfaulte.mataroa.blog/blog/hackerrank-was-broken-but-now-its-actually-harmful/",
+    "matched_keywords": [
+      "broken"
+    ],
+    "pain_points": [
+      "technical_issues"
+    ],
+    "signal_score": 48,
+    "detected_at": "2026-04-25T11:29:11.961399+00:00",
+    "reason": "Complaint about hackerrank detected. Pain points: technical_issues. Medium-confidence signal."
+  }
+]
